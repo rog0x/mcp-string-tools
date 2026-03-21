@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-string-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-string-tools)
+
 # @rog0x/mcp-string-tools
 
 Advanced string manipulation tools for AI agents, served over the Model Context Protocol (MCP).
